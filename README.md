@@ -4,4 +4,4 @@ As part of my analysis of healthcare data, I conducted a detailed evaluation of 
 
 PROJECT IPYNB FILE : https://drive.google.com/file/d/1WlWvnAx_Tc1h2vObk8_iBpeocD4hvZrW/view?usp=sharing
 
-PROJECT PDF FILE : https://docs.google.com/presentation/d/1jftPPmMv21QZvZRZociymxuqM5n7cfi4/edit?usp=sharing&ouid=101939809532471359367&rtpof=true&sd=true
+PROJECT PDF FILE : https://drive.google.com/file/d/1A5GatrvAaQD9R28VbHIa1BQOI7j2Miv-/view?usp=sharing
